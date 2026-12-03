@@ -11,7 +11,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Harsh--k17-black?style=for-the-badge&logo=github)](https://github.com/Harsh-k17)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harsh-khandagale)
 
-
+</div>
 ## 👨‍💻 About Me
 
 - 🎓 MCA Student | 2027 Graduate
@@ -38,9 +38,7 @@ A Python-based application for predicting the price of car.
 
 [View Project →](https://github.com/Harsh-k17/car-price)
 
-</div>
 
----
 
 <div align="center">
 
