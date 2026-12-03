@@ -1,49 +1,124 @@
+<!-- ===================== HEADER ===================== -->
 
 <div align="center">
 
-
 # 👋 Hi, I'm Harsh Khandagale
 
-### 🤖 Aspiring AI/ML Engineer | Python Developer
+### AI/ML Engineer Aspirant | Python Developer | MCA Student
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Machine+Learning+Enthusiast;Building+AI-Powered+Applications;Turning+Ideas+Into+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Exploring+Artificial+Intelligence;Machine+Learning+%7C+Python+%7C+Data+Science;Turning+Ideas+Into+Real+World+Solutions" alt="Typing SVG" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Harsh--k17-black?style=for-the-badge&logo=github)](https://github.com/Harsh-k17)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harsh-khandagale)
+<br/>
+
+<a href="https://github.com/Harsh-k17">
+<img src="https://img.shields.io/badge/GitHub-Harsh--k17-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/harsh-khandagale">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 </div>
+
+---
+
+<!-- ===================== ABOUT ===================== -->
+
 ## 👨‍💻 About Me
 
-- 🎓 MCA Student | 2027 Graduate
-- 🤖 Interested in Artificial Intelligence & Machine Learning
-- 💻 Developing applications using Python
-- 🧠 Learning Machine Learning, Deep Learning & Agentic AI
-- 🚀 Passionate about solving real-world problems
+I'm an MCA student graduating in 2027, passionate about Artificial Intelligence, Machine Learning, and building intelligent software applications.
 
-## 🛠️ Tech Stack
+- 🎓 Master of Computer Applications (MCA) | 2027
+- 🤖 Interested in AI, Machine Learning & Agentic AI
+- 💻 Building projects with Python and Machine Learning
+- 🧠 Exploring intelligent systems and real-world AI applications
+- 🚀 Focused on continuous learning and practical development
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode,mysql" />
+---
+
+<!-- ===================== TECH STACK ===================== -->
+
+## ⚙️ Technologies & Tools
+
+### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=python" />
 </p>
+
+### AI / ML & Data Science
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
+
+### Development Tools
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql" />
+</p>
+
+---
+
+<!-- ===================== PROJECTS ===================== -->
 
 ## 🚀 Featured Projects
 
 ### 🎬 Movie Recommendation System
-Content-based movie recommendation using Python and Machine Learning.
 
-[View Project →](https://github.com/Harsh-k17/Movie_recommendation)
+A content-based Movie Recommendation System that suggests similar movies using Machine Learning and similarity calculations.
 
-### 📚 Car Price Estimator
-A Python-based application for predicting the price of car.
+**Technologies:** Python · Pandas · NumPy · Scikit-learn
 
-[View Project →](https://github.com/Harsh-k17/car-price)
+<a href="https://github.com/Harsh-k17/Movie_recommendation">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" />
+</a>
 
+<br/>
 
+### 🚗 Car Price Estimator
+
+A machine learning-based application designed to estimate car prices using relevant vehicle features.
+
+**Technologies:** Python · Machine Learning · Data Analysis
+
+<a href="https://github.com/Harsh-k17/car-price">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" />
+</a>
+
+---
+
+<!-- ===================== GITHUB STATS ===================== -->
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-### 💡 "Learn. Build. Innovate. Repeat."
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Harsh-k17&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-⭐ Thanks for visiting my profile!
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-k17&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
+
+---
+
+<!-- ===================== CONNECT ===================== -->
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/harsh-khandagale">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://github.com/Harsh-k17">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+
+<br/><br/>
+
+### 💡 Learn. Build. Innovate. Repeat.
+
+⭐ Thanks for visiting my GitHub profile!
+
+</div>
+
