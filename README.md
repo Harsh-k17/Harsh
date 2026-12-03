@@ -85,16 +85,10 @@ Content-based movie recommendation using Python and Machine Learning.
 
 [View Project →](https://github.com/Harsh-k17/Movie_recommendation)
 
-### 📚 Library Management System
-A Python-based application for managing library operations.
+### 📚 Car Price Estimator
+A Python-based application for predicting the price of car.
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Harsh-k17&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-k17&layout=compact&theme=tokyonight&hide_border=true" />
+[View Project →](https://github.com/Harsh-k17/car-price)
 
 </div>
 
