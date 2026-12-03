@@ -11,22 +11,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Harsh--k17-black?style=for-the-badge&logo=github)](https://github.com/Harsh-k17)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harsh-khandagale)
 
-</div>
-
----
-
-<div align="center">
-
-### 💡 "Learn. Build. Innovate. Repeat."
-
-⭐ Thanks for visiting my profile!
-
-</div>
-)
-
-</div>
-
----
 
 ## 👨‍💻 About Me
 
