@@ -1,15 +1,6 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Harsh Khandagale
-
-### 🤖 Aspiring AI/ML Engineer | Python Developer
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Machine+Learning+Enthusiast;Building+AI-Powered+Applications;Turning+Ideas+Into+Reality" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-Harsh--k17-black?style=for-the-badge&logo=github)](https://github.com/Harsh-k17)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](linkedin.com/in/harsh-khandagale)
-<div align="center">
 
 # 👋 Hi, I'm Harsh Khandagale
 
