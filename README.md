@@ -15,42 +15,6 @@
 
 ---
 
-## 👨‍💻 About Me
-
-- 🎓 MCA Student | 2027 Graduate
-- 🤖 Interested in Artificial Intelligence & Machine Learning
-- 💻 Developing applications using Python
-- 🧠 Learning Machine Learning, Deep Learning & Agentic AI
-- 🚀 Passionate about solving real-world problems
-
-## 🛠️ Tech Stack
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode,mysql" />
-</p>
-
-## 🚀 Featured Projects
-
-### 🎬 Movie Recommendation System
-Content-based movie recommendation using Python and Machine Learning.
-
-[View Project →](https://github.com/Harsh-k17/Movie_recommendation)
-
-### 📚 Library Management System
-A Python-based application for managing library operations.
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Harsh-k17&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-k17&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 <div align="center">
 
 ### 💡 "Learn. Build. Innovate. Repeat."
