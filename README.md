@@ -86,19 +86,7 @@ A machine learning-based application designed to estimate car prices using relev
 
 ---
 
-<!-- ===================== GITHUB STATS ===================== -->
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Harsh-k17&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsh-k17&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
 
 <!-- ===================== CONNECT ===================== -->
 
