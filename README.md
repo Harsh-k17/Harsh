@@ -22,6 +22,8 @@
 
 ---
 
+<!-- ===================== ABOUT ===================== -->
+
 ## 👨‍💻 About Me
 
 I'm an MCA student graduating in 2027, focused on Artificial Intelligence, Machine Learning, and building intelligent software systems.
@@ -36,14 +38,18 @@ I enjoy transforming ideas into practical applications using Python, Machine Lea
 
 ---
 
+<!-- ===================== TECH STACK ===================== -->
+
 ## ⚙️ Technologies & Skills
 
 ### Programming & Databases
+
 <p>
 <img src="https://skillicons.dev/icons?i=python,mysql,sqlite" />
 </p>
 
 ### AI / ML & Generative AI
+
 <p>
 <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
 <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge" />
@@ -53,6 +59,7 @@ I enjoy transforming ideas into practical applications using Python, Machine Lea
 </p>
 
 ### Frameworks & Libraries
+
 <p>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
@@ -62,6 +69,7 @@ I enjoy transforming ideas into practical applications using Python, Machine Lea
 </p>
 
 ### Retrieval & AI Infrastructure
+
 <p>
 <img src="https://img.shields.io/badge/FAISS-00599C?style=for-the-badge" />
 <img src="https://img.shields.io/badge/BM25-2563EB?style=for-the-badge" />
@@ -71,11 +79,14 @@ I enjoy transforming ideas into practical applications using Python, Machine Lea
 </p>
 
 ### Tools & Development
+
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,supabase" />
 </p>
 
 ---
+
+<!-- ===================== PROJECTS ===================== -->
 
 ## 🚀 Featured Projects
 
@@ -84,6 +95,7 @@ I enjoy transforming ideas into practical applications using Python, Machine Lea
 An Agentic Mixture of Experts (MoE) based financial question-answering system that combines intelligent query routing, hybrid retrieval, financial tools, and response verification.
 
 **Key Features**
+
 - Intelligent query routing with multiple LLM expertise tiers.
 - Hybrid retrieval using BM25 and FAISS.
 - Reciprocal Rank Fusion (RRF) for combining search results.
@@ -95,9 +107,14 @@ An Agentic Mixture of Experts (MoE) based financial question-answering system th
 
 **Tech Stack:** Python · FastAPI · Streamlit · Groq · Gemini · FAISS · BM25 · RAG · Supabase · Docker
 
+<p>
 <a href="https://github.com/Harsh-k17/agentic-moe-router">
 <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" />
 </a>
+<a href="https://agentic-moe-router-58tvnu8vzdlqtdavkxprvm.streamlit.app/">
+<img src="https://img.shields.io/badge/Live_Demo-Try_Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</a>
+</p>
 
 ---
 
@@ -106,6 +123,7 @@ An Agentic Mixture of Experts (MoE) based financial question-answering system th
 A Machine Learning application that predicts used car prices based on vehicle characteristics using a trained regression model.
 
 **Key Features**
+
 - Data preprocessing and feature engineering.
 - Missing value handling using SimpleImputer.
 - Categorical encoding using OneHotEncoder.
@@ -116,12 +134,14 @@ A Machine Learning application that predicts used car prices based on vehicle ch
 
 **Tech Stack:** Python · Pandas · NumPy · Scikit-learn · Streamlit · Machine Learning
 
+<p>
 <a href="https://github.com/Harsh-k17/car-price">
 <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" />
 </a>
 <a href="https://car-price-4fmmbynbanb3emdgqwycrq.streamlit.app/">
-<img src="https://img.shields.io/badge/Live_Demo-Launch_Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Live_Demo-Try_Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </a>
+</p>
 
 ---
 
@@ -130,18 +150,26 @@ A Machine Learning application that predicts used car prices based on vehicle ch
 A content-based Movie Recommendation System that suggests similar movies based on their features and similarity calculations.
 
 **Key Features**
+
 - Content-based recommendation approach.
 - Movie feature processing and analysis.
 - Similarity-based movie recommendations.
-- Interactive application.
+- Interactive Streamlit application.
 
 **Tech Stack:** Python · Pandas · NumPy · Scikit-learn · Streamlit · Machine Learning
 
+<p>
 <a href="https://github.com/Harsh-k17/Movie_recommendation">
 <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" />
 </a>
+<a href="https://movierecommendation-zjlccgfojdh5atv3kfkhse.streamlit.app/">
+<img src="https://img.shields.io/badge/Live_Demo-Try_Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</a>
+</p>
 
 ---
+
+<!-- ===================== ACHIEVEMENTS ===================== -->
 
 ## 🏆 Achievements & Recognition
 
@@ -150,6 +178,8 @@ A content-based Movie Recommendation System that suggests similar movies based o
 - 🏅 AI Interviewer Project — Runner-up recognition.
 
 ---
+
+<!-- ===================== GITHUB STATISTICS ===================== -->
 
 ## 📊 GitHub Statistics
 
@@ -166,6 +196,8 @@ A content-based Movie Recommendation System that suggests similar movies based o
 </div>
 
 ---
+
+<!-- ===================== CONNECT ===================== -->
 
 ## 🤝 Let's Connect
 
